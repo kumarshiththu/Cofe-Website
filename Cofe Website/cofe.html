@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Spot</title>
+    <link rel="icon" type="image/x-icon" href="img/shithu.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+    <link rel="stylesheet" href="cofe.css">
+    <link href='https://fonts.googleapis.com/css?family=Sofia' rel='stylesheet'>
+    </head>
+<body>
+   <header class="header">
+    <a href="#" class="logo">
+    <img src="img/shithu.png" alt="" id="kumar">
+    </a>
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#products">Products</a>
+        <a href="#review">Review</a>
+        <a href="#contact">Contact us</a>
+        <a href="#blogs">Blogs</a>
+    </nav>
+    <div class="icons">
+        <div class="fa fa-search"></div>
+        <div class="fa fa-shopping-cart" id="cart-btn"></div>
+        <div class="fa fa-bars" id="menu-btn"></div>
+    </div>
+    <div class="search-form">
+        <input type="search" id="search-box" placeholder="search here......">
+        <label for="search-box" class="fas fa-search"></label>
+    </div>
+    <div class="cart-items-container">
+        <div class="cart-items">
+            <span class="fas fa-items"></span>
+            <img src="img/cart-item-1.png" alt="">
+           <div class="content">
+            <h3>cart item 01</h3>
+            <div class="price">$20.99</div>
+        </div>
+        <div class="cart-items">
+            <span class="fas fa-items"></span>
+            <img src="img/cart-item-2.png" alt="">
+            <div class="content">
+             <h3>cart item 02</h3>
+             <div class="price">$20.99</div>
+        </div>
+    </div>
+    <div class="cart-items">
+        <span class="fas fa-items"></span>
+        <img src="img/cart-item-3.png" alt="">
+       <div class="content">
+        <h3>cart item 03</h3>
+        <div class="price">$20.99</div>
+    </div>
+    <div class="cart-items">
+        <span class="fas fa-items"></span>
+        <img src="cart-item-4.png" alt="">
+       <div class="content">
+        <h3>cart item 04</h3>
+        <div class="price">$20.99</div>
+    </div>
+    <a href="#" class="btn">checkout now</a>
+    </div>
+   </header>
+
+
+   <section class="home" id="home">
+    <div class="content">
+        <h3>fresh coffee in the morning</h3>
+        <p>I have measured out my life with coffee spoons.Coffee can be sweet or bitter depending on its temperature... just like people</p>
+        <a href="#" class="btn">get yours now</a>
+    </div>
+        <video autoplay loop muted  class="bc">
+            <source src="img/videoplayback (online-video-cutter.com).mp4" type="video/mp4">
+</section>
+
+
+   <section class="about" id="about">
+    <h1 class="heading"> <span>About</span>Us</h1>
+    <div class="row">
+        <div class="img">
+            <img src="img/WhatsApp Image 2025-03-25 at 3.17.09 AM 3.jpeg" alt="">
+        </div>
+        <div class="content">
+            <h3>What Make Our Coffee Special?</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum vitae, nam vel modi,</p>
+            <a href="http://" class="btn">Learn More</a>
+        </div>
+    </div>
+   </section>
+
+
+   <section class="menu" id="menu">
+    <h1 class="heading">Our<span>menu</span></h1>
+    <div class="box-container">
+        <div class="box">
+            <img src="img/cup img/cup2..png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        <div class="box">
+            <img src="img/menu-2.png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        <div class="box">
+            <img src="img/menu-3.png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        <div class="box">
+            <img src="img/menu-4.png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        <div class="box">
+            <img src="img/menu-5.png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        <div class="box">
+            <img src="img/menu-6.png" alt="">
+            <h3>Tasty And Healthy</h3>
+            <div class="price">$150.99 <span>20.99</span></div>
+            <a href="http://" class="btn">add to cart </a>
+        </div>
+        
+    </div>
+   </section>
+
+   <!-- <section js>
+    <div class="header">
+        <p class="logo">LOGO</p>
+        <div class="cart"><i class="fa-solid fa-cart-shopping"></i>
+          <p id="count">0</p>
+        </div>
+      </div>
+      <div class="container">
+        <div id="root"></div>
+        <div class="sidebar">
+          <div class="head">
+            <p>My Cart</p>
+          </div>
+          <div id="cartItem">Your cart is empty</div>
+          <div class="foot">
+            <h3>Total</h3>
+            <h2 id="total">$ 0.00</h2>
+          </div>
+        </div>
+      </div>
+</section> -->
+
+
+   <section class="products" id="products">
+    <h1 class="heading">Our<span>Products</span></h1>
+    <div class="box-container">
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fas fa-shopping-cart"></a>
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <p id="count">0</p>
+            </div>
+            <div class="img">
+                <img src="img/coffee product.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Fresh Coffee</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.99 <span>30.99</span></div>
+            </div>
+        </div>
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fas fa-shopping-cart"></a>
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+            </div>
+            <div class="img">
+                <img src="img/coffee product.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Fresh Coffee</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.99 <span>30.99</span></div>
+            </div>
+        </div>
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fas fa-shopping-cart"></a>
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+            </div>
+            <div class="img">
+                <img src="img/coffee product.png" alt="">
+            </div>
+            <div class="content">
+                <h3>Fresh Coffee</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="price">$20.99 <span>30.99</span></div>
+            </div>
+        </div>
+    </div>
+   </section>
+
+
+   <section class="review" id="review">
+    <h1 class="heading"> Customer's <span>Review</span></h1>
+    <div class="box-container">
+        <div class="box">
+            <img src="img/quote-img.png" alt="" class="quote">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa impedit architecto saepe neque. Perferendis, nam, minus voluptatum fuga,</p>
+            <img src="img/off png.png" alt="" srcset="" style="border-radius: 50%; width: 10rem; height: 10rem;">
+            <h3>Aalia</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+        </div>
+        <div class="box">
+            <img src="img/quote-img.png" alt="" class="quote">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa impedit architecto saepe neque. Perferendis, nam, minus voluptatum fuga,</p>
+            <img src="img/pic-2.png" alt="" srcset="" style="border-radius: 50%; width: 10rem; height: 10rem;">
+            <h3>Hanithra</h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+        </div>
+        <div class="box">
+            <img src="img/quote-img.png" alt="" class="quote">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsa impedit architecto saepe neque. Perferendis, nam, minus voluptatum fuga,</p>
+            <img src="img/pic-3.png" alt="" srcset="" style="border-radius: 50%; width: 10rem; height: 10rem;">
+            <h3></h3>
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+        </div>
+    </div>
+   </section>
+
+   
+   <section class="contact" id="contact">
+    <h1 class="heading"> <span>contaCt</span> us </h1>
+    <div class="row">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62589.38927838923!2d77.71539695!3d11.346626149999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba96f46762f4671%3A0xd97da6e3d9c7f75e!2sErode%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1742343203976!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <form action="">
+            <h3>get in tough</h3>
+            <div class="inputBox">
+                <span class="fas fa-user"></span>
+                <input type="text" placeholder="name">
+           </div>
+           <div class="inputBox">
+            <span class="fas fa-envelope"></span>
+            <input type="email" placeholder="email">
+       </div>
+       <div class="inputBox">
+        <span class="fas fa-phone"></span>
+        <input type="number" placeholder="number">
+      </div>
+      <input type="submit" value="contact now" class="btn">
+        </form>
+    </div>
+   </section>
+
+   <section class="blogs" id="blogs">
+        <h1 class="heading"> our <span>blogs</span> </h1>
+        <div class="box-container">
+           <div class="box">
+            <div class="image">
+                <img src="img/red coffe.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="" class="title"> Tasty and refreshing coffee</a>
+                <span>by admin / 08 aug , 2003</span>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda vel officiis, minima cumque dolorum non quos,</p>
+                <a href="" class="btn">read more</a>
+            </div>
+           </div> 
+           <div class="box">
+            <div class="image">
+                <img src="img/red coffe2.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="" class="title"> Tasty and refreshing coffee</a>
+                <span>by admin / 08 aug , 2003</span>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda vel officiis, minima cumque dolorum non quos,</p>
+                <a href="" class="btn">read more</a>
+            </div>
+           </div>
+           <div class="box">
+            <div class="image">
+                <img src="img/red coffee3.jpg" alt="">
+            </div>
+            <div class="content">
+                <a href="" class="title"> Tasty and refreshing coffee</a>
+                <span>by admin / 08 aug , 2003</span>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda vel officiis, minima cumque dolorum non quos,</p>
+                <a href="" class="btn">read more</a>
+            </div>
+           </div>  
+        </div>
+   </section>
+<!---------------------------footer line------------------------------>
+   <section class="footer">
+    <div class="share">
+        <a href="" class="fab fa-facebook-f"></a>
+        <a href="" class="fab fa-twitter"></a>
+        <a href="" class="fab fa-instagram"></a>
+        <a href="" class="fab fa-linkedin"></a>
+        <a href="" class="fab fa-pinterest"></a>
+    </div>
+    <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#products">Products</a>
+        <a href="#review">Review</a>
+        <a href="#contact">Sontact us</a>
+        <a href="#blogs">Blogs</a>
+    </nav>
+    </div>
+    <div class="credit">created by <span>kd bby</span></div>
+   </section>
+   <!---------------------------JS link------------------------------>
+   <script src="cofe.js"></script>
+   <script src="cofe2.js"></script>
+</body>
+</html>
